@@ -23,7 +23,9 @@ To provide developers with a seamless interface for integrating OpenAI's latest 
 
 ## Scope
 
-This application supports developers, researchers, and businesses wishing to leverage AI language understanding within their digital products or research.
+The ChatGPT App supports any user or developer aiming to use the latest GPT language models from OpenAI in a variety of contexts. This includes, but is not limited to, developers, researchers, and businesses aiming to integrate AI-powered language understanding and production into their frameworks or project pipelines.
+
+The application not only covers the functional aspects of interacting with the language models, but also includes more strategic elements such as cost management and fine-tuning options. It further includes a variety of usage and control options, making it adaptable to a wide range of individual user requirements.
 
 ## Getting Started
 
