@@ -6,13 +6,20 @@ The ChatGPT App is a Python-based tool enabling users to interact with OpenAI's 
 
 To provide developers with a seamless interface for integrating OpenAI's latest GPT language models while optimizing API costs and empowering a range of text-based functionalities.
 
-## Objectives
+### Objectives
 
-- **Seamless OpenAI API Integration**: Build a smooth interface for incorporating the newest OpenAI language models.
-- **Support Diverse Use Cases**: The app caters to use cases including text generation, completions, and conversation models.
-- **Customize Model Behavior**: Offer control over model's behavior to meet diverse requirements.
-- **Optimize API Costs**: Assist in economical use of the OpenAI API by managing context and constraints.
-- **User-Friendly Interface**: Ensure an intuitive experience with options to save, name, and manage conversations.
+- **Seamless OpenAI API Integration**: The application aims to create an interface that can smoothly incorporate the latest language models from OpenAI into users' applications and projects.
+
+- **Support Diverse Use Cases**: The application intends to cater to many different use cases, including text generation, completion, conversation modeling, and conversation history. The aim of the app extends to the exploration of **prompt engineering**, an aspect of computer science that deals with the prompt-modeling and understanding the use of natural language processing and its effect on the LLM responses.
+
+- **Customize Model Behavior**: The system strives to give users a high level of control over the model's behavior and outputs, meeting a wide range of requirements and usage scenarios.
+
+- **Optimize API Costs**: The aim is to help users make the most of the OpenAI API in an economical manner by cost-efficient API utilization.
+* This extends towards context utilization. ChatGPT works best when offered the best set of context and constraints that drive it forward to provide a response. 
+* Utilizing more context equates to higher costs, thus driving the opportunities to reduce costs whilst providing the best answers at the same time. This _is a challenging narrative to follow effectively and efficiently_. 
+* This section stands for a basis of future improvement of the program, including pursuing research interests and finding the best practices for efficient API usage.
+
+- **User-Friendly Interface**: Create a user-friendly interface with options to save, name, and load conversations. The goal is to enhance the user experience and make interactions with the app intuitive.
 
 ## Scope
 
