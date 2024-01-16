@@ -1,5 +1,3 @@
-# ChatGPT App Documentation
-
 ## Introduction
 
 The ChatGPT App is a Python-based tool enabling users to interact with OpenAI's latest GPT language models through a user-friendly interface. It's designed for developers seeking to integrate these models into their projects efficiently and cost-effectively.
