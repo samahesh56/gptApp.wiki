@@ -16,7 +16,7 @@ To provide developers with a seamless interface for integrating OpenAI's latest 
 
 - **Optimize API Costs**: The aim is to help users make the most of the OpenAI API in an economical manner by cost-efficient API utilization.
      1. This extends towards context utilization. ChatGPT works best when offered the best set of context and constraints that drive it forward to provide a response. 
-    2. Utilizing more context equates to higher costs, thus driving the opportunities to reduce costs whilst providing the best answers at the same time. This _is a challenging narrative to follow effectively and efficiently_. 
+    2. Utilizing more context equates to higher costs, thus driving the opportunities to reduce costs whilst providing the best answers at the same time. _This is a challenging narrative to follow effectively and efficiently_. 
     3. This section stands for a basis of future improvement of the program, including pursuing research interests and finding the best practices for efficient API usage.
 
 - **User-Friendly Interface**: Create a user-friendly interface with options to save, name, and load conversations. The goal is to enhance the user experience and make interactions with the app intuitive.
